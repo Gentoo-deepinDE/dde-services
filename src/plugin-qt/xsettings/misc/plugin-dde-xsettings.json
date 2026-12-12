@@ -1,0 +1,14 @@
+{
+  "name": "org.deepin.dde.XSettings1",
+  "libPath": "libplugin-dde-xsettings.so",
+  "startType": "Resident",
+  "pluginType": "qt",
+  "condition": {
+    "sessionType": "x11"
+  },
+  "policy": [
+    {
+      "path": "/org/deepin/dde/XSettings1"
+    }
+  ]
+}
